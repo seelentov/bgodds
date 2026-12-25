@@ -1,0 +1,18 @@
+[package]
+name = "bgodds"
+description = "Live combat odds and warband positioning for Hearthstone Battlegrounds"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.98"
+license = "MIT"
+repository = "https://github.com/seelentov/bgodds"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+# AutoTavern engine, community branch for patch 37.2.2.
+taverngym = { git = "https://github.com/LIMITEDRUSH/AutoTavern.git", rev = "4dcbdc8c93095b99086e219501f8620e3c644076" }
+
+[profile.release]
+lto = "thin"
+codegen-units = 1

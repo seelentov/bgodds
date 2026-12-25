@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>BgOdds</AssemblyName>
+    <Nullable>disable</Nullable>
+    <NoWarn>CS0649</NoWarn>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <HSDir>/Applications/Hearthstone</HSDir>
+    <Managed>$(HSDir)/Hearthstone.app/Contents/Resources/Data/Managed</Managed>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="$(HSDir)/BepInEx/core/BepInEx.dll" Private="false" />
+    <Reference Include="$(Managed)/Assembly-CSharp.dll" Private="false" />
+    <Reference Include="$(Managed)/Assembly-CSharp-firstpass.dll" Private="false" />
+    <Reference Include="$(Managed)/Blizzard.T5.*.dll" Private="false" />
+    <Reference Include="$(Managed)/blizzard.bgsclient.dll" Private="false" />
+    <Reference Include="$(Managed)/Newtonsoft.Json.dll" Private="false" />
+    <Reference Include="$(Managed)/UnityEngine.dll" Private="false" />
+    <Reference Include="$(Managed)/UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="$(Managed)/UnityEngine.IMGUIModule.dll" Private="false" />
+    <Reference Include="$(Managed)/UnityEngine.TextRenderingModule.dll" Private="false" />
+  </ItemGroup>
+
+</Project>
