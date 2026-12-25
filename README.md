@@ -69,8 +69,8 @@ its [community version for patch 37.2.2](https://github.com/LIMITEDRUSH/AutoTave
 
 ## Check the odds yourself
 
-Every fight is saved to `BepInEx/plugins/BgOdds/fights.jsonl` with the prediction and the real result. To simulate saved
-fights again:
+Fights are saved to `BepInEx/plugins/BgOdds/fights.jsonl` with the prediction and the real result, except fights against a
+dead player's ghost and the last fight of a game. To simulate saved fights again:
 
 ```sh
 jq -c .request fights.jsonl | target/release/bgodds
